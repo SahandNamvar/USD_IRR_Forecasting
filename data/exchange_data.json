@@ -1,15 +1,15 @@
 {
     "meta": {
-        "total_records": 4027,
-        "last_update": "2026-12-12",
-        "last_close_price": 2877500,
+        "total_records": 4028,
+        "last_update": "2026-12-13",
+        "last_close_price": 2885000,
         "lowest_close_price": 13350,
         "data_range": [
             "2011",
             "2026"
         ],
-        "change_amount_yesterday": 32500,
-        "change_percent_yesterday": 1.13
+        "change_amount_yesterday": 7500,
+        "change_percent_yesterday": 0.26
     },
     "charts": {
         "line_area_chart": [
@@ -16120,6 +16120,10 @@
             {
                 "time": "2026-12-12",
                 "value": 2877500
+            },
+            {
+                "time": "2026-12-13",
+                "value": 2885000
             }
         ],
         "candlestick_chart": [
@@ -44311,11 +44315,26 @@
                 "high": 2888000,
                 "low": 2850000,
                 "close": 2877500
+            },
+            {
+                "time": "2026-12-13",
+                "open": 2881300,
+                "high": 2930000,
+                "low": 2870000,
+                "close": 2885000
             }
         ]
     },
     "tables": {
         "recent_rates": [
+            {
+                "Gregorian Date": "2026-12-13",
+                "Persian Date": "1405/09/22",
+                "Open Price": 2881300,
+                "Low Price": 2870000,
+                "High Price": 2930000,
+                "Close Price": 2885000
+            },
             {
                 "Gregorian Date": "2026-12-12",
                 "Persian Date": "1405/09/21",
@@ -44387,14 +44406,6 @@
                 "Low Price": 2950000,
                 "High Price": 2988000,
                 "Close Price": 2950000
-            },
-            {
-                "Gregorian Date": "2026-12-01",
-                "Persian Date": "1405/09/10",
-                "Open Price": 2950000,
-                "Low Price": 2950000,
-                "High Price": 2950210,
-                "Close Price": 2950210
             }
         ]
     }
