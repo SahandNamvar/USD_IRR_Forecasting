@@ -1,15 +1,15 @@
 {
     "meta": {
-        "total_records": 4030,
-        "last_update": "2026-12-15",
-        "last_close_price": 2855000,
+        "total_records": 4031,
+        "last_update": "2026-12-16",
+        "last_close_price": 2875000,
         "lowest_close_price": 13350,
         "data_range": [
             "2011",
             "2026"
         ],
-        "change_amount_yesterday": 3000,
-        "change_percent_yesterday": 0.11
+        "change_amount_yesterday": 20000,
+        "change_percent_yesterday": 0.7
     },
     "charts": {
         "line_area_chart": [
@@ -16132,6 +16132,10 @@
             {
                 "time": "2026-12-15",
                 "value": 2855000
+            },
+            {
+                "time": "2026-12-16",
+                "value": 2875000
             }
         ],
         "candlestick_chart": [
@@ -44344,11 +44348,26 @@
                 "high": 2886800,
                 "low": 2833000,
                 "close": 2855000
+            },
+            {
+                "time": "2026-12-16",
+                "open": 2862200,
+                "high": 2875000,
+                "low": 2842500,
+                "close": 2875000
             }
         ]
     },
     "tables": {
         "recent_rates": [
+            {
+                "Gregorian Date": "2026-12-16",
+                "Persian Date": "1405/09/25",
+                "Open Price": 2862200,
+                "Low Price": 2842500,
+                "High Price": 2875000,
+                "Close Price": 2875000
+            },
             {
                 "Gregorian Date": "2026-12-15",
                 "Persian Date": "1405/09/24",
@@ -44420,14 +44439,6 @@
                 "Low Price": 2910000,
                 "High Price": 2970200,
                 "Close Price": 2925000
-            },
-            {
-                "Gregorian Date": "2026-12-05",
-                "Persian Date": "1405/09/14",
-                "Open Price": 2940000,
-                "Low Price": 2940000,
-                "High Price": 2940000,
-                "Close Price": 2940000
             }
         ]
     }
